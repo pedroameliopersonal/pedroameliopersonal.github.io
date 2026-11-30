@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pedro Amelio | Personal Trainer</title>
+
+<style>
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #101410;
+color: white;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 25px 8%;
+background: #101410;
+}
+
+.logo {
+font-size: 23px;
+font-weight: bold;
+color: #b5e853;
+}
+
+nav a {
+color: white;
+text-decoration: none;
+margin-left: 25px;
+font-size: 14px;
+}
+
+.hero {
+min-height: 550px;
+padding: 110px 10%;
+display: flex;
+align-items: center;
+background: linear-gradient(110deg, #101410, #283527);
+}
+
+.hero-content {
+max-width: 650px;
+}
+
+.hero h1 {
+font-size: 52px;
+line-height: 1.15;
+margin-bottom: 25px;
+}
+
+.hero h1 span {
+color: #b5e853;
+}
+
+.hero p {
+font-size: 18px;
+line-height: 1.7;
+color: #d1d1d1;
+margin-bottom: 35px;
+}
+
+.botao {
+display: inline-block;
+padding: 16px 30px;
+background: #b5e853;
+color: #101410;
+text-decoration: none;
+font-weight: bold;
+border-radius: 5px;
+}
+
+section {
+padding: 80px 10%;
+}
+
+h2 {
+font-size: 34px;
+margin-bottom: 25px;
+}
+
+.sobre p {
+font-size: 17px;
+line-height: 1.8;
+color: #ccc;
+max-width: 800px;
+}
+
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 25px;
+margin-top: 35px;
+}
+
+.card {
+background: #202820;
+padding: 30px;
+border-radius: 8px;
+}
+
+.card h3 {
+color: #b5e853;
+margin-bottom: 15px;
+}
+
+.card p {
+color: #ccc;
+line-height: 1.6;
+}
+
+.contato {
+text-align: center;
+background: #202820;
+}
+
+footer {
+text-align: center;
+padding: 25px;
+color: #999;
+font-size: 13px;
+}
+
+@media(max-width: 700px) {
+
+header {
+flex-direction: column;
+gap: 20px;
+}
+
+nav a {
+margin: 8px;
+}
+
+.hero h1 {
+font-size: 38px;
+}
+
+.hero {
+padding: 80px 8%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">PEDRO AMELIO</div>
+
+<nav>
+<a href="#sobre">Sobre</a>
+<a href="#especialidades">Especialidades</a>
+<a href="#contato">Contato</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Transforme seu corpo.
+<br>
+Melhore sua <span>postura.</span>
+</h1>
+
+<p>
+Treinamento personalizado para quem busca
+emagrecimento, saúde, qualidade de vida
+e evolução física com acompanhamento profissional.
+</p>
+
+<a class="botao" href="#contato">
+QUERO COMEÇAR
+</a>
+
+</div>
+
+</section>
+
+<section class="sobre" id="sobre">
+
+<h2>Como posso ajudar?</h2>
+
+<p>
+Meu trabalho é ajudar pessoas a alcançarem seus objetivos
+por meio de um treinamento individualizado, respeitando
+suas necessidades, limitações e rotina.
+
+Com foco em postura, emagrecimento e condicionamento
+físico, desenvolvo estratégias para promover resultados
+consistentes e uma vida mais saudável.
+</p>
+
+</section>
+
+<section id="especialidades">
+
+<h2>Minhas especialidades</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Emagrecimento</h3>
+<p>
+Treinamento planejado para auxiliar na redução
+de gordura corporal e na construção de hábitos saudáveis.
+</p>
+</div>
+
+<div class="card">
+<h3>Postura</h3>
+<p>
+Exercícios e estratégias para trabalhar consciência
+corporal, mobilidade e alinhamento postural.
+</p>
+</div>
+
+<div class="card">
+<h3>Condicionamento físico</h3>
+<p>
+Desenvolvimento da força, resistência e capacidade
+física para melhorar sua qualidade de vida.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Treine onde estiver</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Consultoria on-line</h3>
+<p>
+Tenha acompanhamento e planejamento de treinos
+personalizados, com flexibilidade para treinar
+onde e quando quiser.
+</p>
+</div>
+
+<div class="card">
+<h3>Personal presencial</h3>
+<p>
+Acompanhamento individualizado, orientação
+durante os exercícios e atenção à execução
+dos movimentos.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="contato" id="contato">
+
+<h2>Seu próximo passo começa agora!</h2>
+
+<p>
+Vamos conversar sobre seus objetivos?
+</p>
+
+<br>
+
+<a class="botao"
+href="https://wa.me/55SEUNUMERO"
+target="_blank">
+FALE COMIGO PELO WHATSAPP
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Pedro Amelio | Personal Trainer</p>
+
+</footer>
+
+</body>
+</html>
